@@ -30,7 +30,18 @@ break;
             a_triangulo=(base*altura)/2;
             System.out.println("El area del triangulo es: "+a_triangulo);
             System.out.println("---------------------------");
-
+break;
+            case 3:
+            System.out.println("-----Area del circulo-----");
+            System.out.println("Ingrese el valor del radio");
+            radio=sc.nextDouble();
+            a_circulo=PI*(radio*radio);
+            System.out.println("El area del circulo es: "+a_circulo);
+            System.out.println("---------------------------"); 
+break;
+default:
+              System.out.println("Opcion no valida"); 
+  
 
     }
 
