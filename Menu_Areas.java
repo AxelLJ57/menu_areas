@@ -4,7 +4,7 @@ public static void main(String[] args) {
     Scanner sc=new Scanner(System.in);
    final double PI=3.1416;
    int respuesta;
-   double lado, a_cuadrado;
+   double lado, a_cuadrado, base, altura, a_triangulo, radio, a_circulo;
    char salir = 's';
    do {
     System.out.println("-----Menu de Áreas-----");
@@ -22,11 +22,13 @@ public static void main(String[] args) {
             System.out.println("---------------------------");
 break;
         case 2:
-    System.out.println("-----Area del triangulo-----");
-            System.out.println("Ingrese el valor de un lado");
-            lado=sc.nextDouble();
-            a_cuadrado=lado*lado;
-            System.out.println("El area del cuadrado es: "+a_cuadrado);
+            System.out.println("-----Area del triangulo-----");
+            System.out.println("Ingrese el valor de la base");
+            base=sc.nextDouble();
+            System.out.println("Ingrese el valor de la altura");
+            altura=sc.nextDouble();
+            a_triangulo=(base*altura)/2;
+            System.out.println("El area del triangulo es: "+a_triangulo);
             System.out.println("---------------------------");
 
 
