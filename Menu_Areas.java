@@ -3,11 +3,34 @@ public class Menu_Areas {
 public static void main(String[] args) {
     Scanner sc=new Scanner(System.in);
    final double PI=3.1416;
-   int peimetro, respuesta;
+   int respuesta;
+   double lado, a_cuadrado;
    char salir = 's';
    do {
     System.out.println("-----Menu de Áreas-----");
-    System.out.prinln();
+    System.out.println("Ingrese 1 para Cuadrado");
+    System.out.println("Ingrese 2 para Triangulo");
+    System.out.println("Ingrese 3 para Circulo");
+    respuesta=sc.nextInt();
+    switch (respuesta){
+        case 1:
+            System.out.println("-----Area del cuadrado-----");
+            System.out.println("Ingrese el valor de un lado");
+            lado=sc.nextDouble();
+            a_cuadrado=lado*lado;
+            System.out.println("El area del cuadrado es: "+a_cuadrado);
+            System.out.println("---------------------------");
+break;
+        case 2:
+    System.out.println("-----Area del triangulo-----");
+            System.out.println("Ingrese el valor de un lado");
+            lado=sc.nextDouble();
+            a_cuadrado=lado*lado;
+            System.out.println("El area del cuadrado es: "+a_cuadrado);
+            System.out.println("---------------------------");
+
+
+    }
 
    } while (salir!='s');
 }
